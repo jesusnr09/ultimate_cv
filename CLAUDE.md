@@ -55,9 +55,9 @@ La ampliación está autorizada por Jesus y conserva las cuatro tarjetas origina
 
 - **Investigación con microdatos ENAHO**: https://github.com/jesusnr09/Temas_enaho
   Herramienta de terminal que organiza microdatos del INEI y propone temas de investigación con apoyo de Claude. Calcula brechas con Polars y exporta fichas de investigación y datasets con controles de calidad. Tecnologías: Python, Polars, Claude Code.
-- **Pipeline de investigación académica**: https://github.com/jnichor/Top_papers_creator
+- **Pipeline de investigación académica**: https://github.com/jesusnr09/Top_papers_creator
   Pipeline en Python que coordina descubrimiento de datos, evaluación de ideas, análisis y redacción de borradores en LaTeX con Claude Code. Incluye revisiones y puntos de decisión humana, con progreso guardado entre etapas. Tecnologías: Python, Claude Code, LaTeX.
-- **Gestión de ventas y demanda**: https://github.com/jnichor/predictor-de-ventas
+- **Gestión de ventas y demanda**: https://github.com/jesusnr09/predictor-de-ventas
   Aplicación web para registrar ventas, controlar inventario y consultar reportes. Calcula proyecciones de demanda y sugerencias de reposición a partir del historial de ventas. Tecnologías: Next.js, TypeScript, Supabase.
 - **Automatización de videos web**: https://github.com/jnichor/creador_videos_ai
   Pipeline para crear videos promocionales de sitios web con recorridos de página, voz y subtítulos sincronizados. Combina plantillas HTML, captura con Playwright y composición con FFmpeg para distintos formatos. Tecnologías: Python, Playwright, FFmpeg.
