@@ -42,18 +42,18 @@ El enlace a `style.css` en `index.html` usa `?v=` con los primeros 12 caracteres
 ## Enlaces
 
 - LinkedIn: https://www.linkedin.com/in/jesus27nicho
-- GitHub: https://github.com/jnichor
+- GitHub: https://github.com/jesusnr09
 - Proyecto laboral (2026): https://linkedin-job-dashboard.vercel.app/
 - ChatGPT (2024; periodo 2020–2023): https://github.com/jnichor/Tesis_ImpactoGPT/blob/main/Tesis_GPT.pdf
-- Deserción escolar (2023; datos de 2021): https://github.com/jnichor/Deserci-n_escolar_TF/blob/main/R_PYTHON_TF_GRUPO8/results/R_PYTHON_TF.pdf
-- Seguros de salud (2023; datos de 2017): https://github.com/jnichor/Censo_Seguro_trabajo/blob/main/TrabajoFinal-Grupo3_ManejodeBasesdeDatos.pdf
+- Deserción escolar (2023; datos de 2021): https://github.com/jesusnr09/Deserci-n_escolar_TF/blob/main/R_PYTHON_TF_GRUPO8/results/R_PYTHON_TF.pdf
+- Seguros de salud (2023; datos de 2017): https://github.com/jesusnr09/Censo_Seguro_trabajo/blob/main/TrabajoFinal-Grupo3_ManejodeBasesdeDatos.pdf
 - Curso de docencia: https://github.com/alexanderquispe/deep-learning-up
 
 ## Proyectos adicionales verificados en GitHub
 
 La ampliación está autorizada por Jesus y conserva las cuatro tarjetas originales y el voluntariado. Las siguientes funciones se verificaron en README y código, sin ejecutar los repositorios. No atribuyas autoría exclusiva, fechas de finalización, impactos, publicaciones conseguidas ni precisión de pronósticos. Muestra «Repositorio público» en lugar de año. Los enlaces principales de las cuatro herramientas van al repositorio con badge GITHUB; el cuaderno geoespacial tiene análisis WEB y código GITHUB; no hay peticiones a GitHub durante la navegación.
 
-- **Investigación con microdatos ENAHO**: https://github.com/jnichor/Temas_enaho
+- **Investigación con microdatos ENAHO**: https://github.com/jesusnr09/Temas_enaho
   Herramienta de terminal que organiza microdatos del INEI y propone temas de investigación con apoyo de Claude. Calcula brechas con Polars y exporta fichas de investigación y datasets con controles de calidad. Tecnologías: Python, Polars, Claude Code.
 - **Pipeline de investigación académica**: https://github.com/jnichor/Top_papers_creator
   Pipeline en Python que coordina descubrimiento de datos, evaluación de ideas, análisis y redacción de borradores en LaTeX con Claude Code. Incluye revisiones y puntos de decisión humana, con progreso guardado entre etapas. Tecnologías: Python, Claude Code, LaTeX.
@@ -62,7 +62,7 @@ La ampliación está autorizada por Jesus y conserva las cuatro tarjetas origina
 - **Automatización de videos web**: https://github.com/jnichor/creador_videos_ai
   Pipeline para crear videos promocionales de sitios web con recorridos de página, voz y subtítulos sincronizados. Combina plantillas HTML, captura con Playwright y composición con FFmpeg para distintos formatos. Tecnologías: Python, Playwright, FFmpeg.
 
-**Densidad poblacional y superficie construida**: https://jnichor.github.io/website_GPT/maps.html, código https://github.com/jnichor/website_GPT. Cuaderno de Python sobre Sri Lanka, Bangladesh e India, con datos de WorldPop y Google Open Buildings. GeoPandas y Folium aparecen en el código publicado. No atribuyas un año de culminación ni lo presentes como aplicación terminada: la página publicada incluye trazas de errores (rasterio ausente). Describe el análisis de forma neutral.
+**Densidad poblacional y superficie construida**: https://jesusnr09.github.io/website_GPT/maps.html, código https://github.com/jesusnr09/website_GPT. Cuaderno de Python sobre Sri Lanka, Bangladesh e India, con datos de WorldPop y Google Open Buildings. GeoPandas y Folium aparecen en el código publicado. No atribuyas un año de culminación ni lo presentes como aplicación terminada: la página publicada incluye trazas de errores (rasterio ausente). Describe el análisis de forma neutral.
 
 El pipeline académico se identifica en su repositorio como Papers-HQ. La aplicación de ventas exige autenticación para sus operaciones; no presentes su homepage como demo abierta. El PDF y las competencias declaradas del currículo no cambian por esta ampliación.
 
